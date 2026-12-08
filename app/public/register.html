@@ -1,0 +1,22 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Register - FormGuard</title><link rel="stylesheet" href="/styles.css"></head>
+<body><header><span class="brand">FormGuard Demo</span><a href="/index.html">Home</a><a href="/register.html">Register</a><a href="/contact.html">Contact</a><a href="/messages.html">Messages</a></header><main>
+<h1>Create an account</h1>
+<p class="lead">All fields are required.</p>
+<form id="register-form" novalidate>
+  <label for="name">Full name</label>
+  <input id="name" name="name" type="text" autocomplete="name" data-testid="name">
+  <div class="error" id="name-error" data-testid="name-error" role="alert"></div>
+
+  <label for="email">Email address</label>
+  <input id="email" name="email" type="email" autocomplete="email" data-testid="email">
+  <div class="error" id="email-error" data-testid="email-error" role="alert"></div>
+
+  <label for="password">Password (8 characters or more)</label>
+  <input id="password" name="password" type="password" autocomplete="new-password" data-testid="password">
+  <div class="error" id="password-error" data-testid="password-error" role="alert"></div>
+
+  <button type="submit" data-testid="submit">Create account</button>
+</form>
+<div id="success" class="banner hidden" data-testid="success" role="status"></div>
+</main>
+<script src="/app-config.js"></script><script src="/register.js"></script></body></html>

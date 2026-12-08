@@ -1,0 +1,25 @@
+{
+  "name": "formguard",
+  "version": "1.0.0",
+  "description": "Playwright + TypeScript test suite for form validation, API validation and basic security checks, run against a small purpose-built demo app.",
+  "private": true,
+  "scripts": {
+    "start": "node app/server.js",
+    "start:buggy": "FORMGUARD_MODE=buggy node app/server.js",
+    "test": "playwright test",
+    "test:ui": "playwright test --project=chromium --project=firefox --project=webkit --project=mobile-chrome tests/ui",
+    "test:api": "playwright test --project=api",
+    "test:security": "playwright test --project=api tests/security",
+    "test:buggy": "FORMGUARD_MODE=buggy playwright test",
+    "test:smoke": "playwright test --grep @smoke --project=chromium",
+    "report": "playwright show-report"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.65.2",
+    "@types/node": "^22.0.0",
+    "typescript": "^5.6.0"
+  },
+  "dependencies": {
+    "express": "^4.21.0"
+  }
+}

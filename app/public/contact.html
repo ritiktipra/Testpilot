@@ -1,0 +1,23 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Contact - FormGuard</title><link rel="stylesheet" href="/styles.css"></head>
+<body><header><span class="brand">FormGuard Demo</span><a href="/index.html">Home</a><a href="/register.html">Register</a><a href="/contact.html">Contact</a><a href="/messages.html">Messages</a></header><main>
+<h1>Send us a message</h1>
+<p class="lead">We keep messages on the Messages page so you can check they arrived.</p>
+<form id="contact-form" novalidate>
+  <label for="c-name">Your name</label>
+  <input id="c-name" type="text" data-testid="contact-name">
+  <div class="error" id="c-name-error" data-testid="contact-name-error" role="alert"></div>
+
+  <label for="c-email">Email address</label>
+  <input id="c-email" type="email" data-testid="contact-email">
+  <div class="error" id="c-email-error" data-testid="contact-email-error" role="alert"></div>
+
+  <label for="c-message">Message</label>
+  <textarea id="c-message" rows="5" data-testid="contact-message"></textarea>
+  <div class="counter" id="counter" data-testid="counter">0 / 500</div>
+  <div class="error" id="c-message-error" data-testid="contact-message-error" role="alert"></div>
+
+  <button type="submit" data-testid="contact-submit">Send message</button>
+</form>
+<div id="c-success" class="banner hidden" data-testid="contact-success" role="status">Message sent.</div>
+</main>
+<script src="/app-config.js"></script><script src="/contact.js"></script></body></html>
