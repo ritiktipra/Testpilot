@@ -116,12 +116,6 @@ Import `postman/formguard.postman_collection.json`, start the app with `npm star
 
 The HTML report from each job is saved as a build artifact for 7 days.
 
-## Limitations
-
-- The app under test is a small demo, not a production system.
-- Data is held in memory and lost when the server restarts.
-- WebKit can be unstable on some Windows machines. The Linux CI runner is the reference environment for WebKit results.
-
 ## Author
 
 Ritik Chauhan, B.E. Electronics & Communication Engineering
